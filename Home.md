@@ -1,0 +1,1 @@
+Welcome to the [metal coat](https://metal-coat.com/) - your partner in [Thermal Spray Equipment](https://metal-coat.com/) and [Thermal Spray Equipment Manufacturer](https://metal-coat.com/)
